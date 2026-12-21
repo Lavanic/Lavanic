@@ -374,7 +374,7 @@ def svg_overwrite(filename, theme, age_data, commit_data, star_data, repo_data, 
     tree = etree.parse(filename)
     root = tree.getroot()
     ascii_overwrite(root, theme)
-    find_and_replace(root, 'age_data', age_data)
+    justify_format(root, 'age_data', age_data, 49)
     justify_format(root, 'commit_data', commit_data, 22)
     justify_format(root, 'star_data', star_data, 14)
     justify_format(root, 'repo_data', repo_data, 6)
